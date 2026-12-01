@@ -14,7 +14,7 @@ export const translations = {
       description: "From luxury villa tours and apartment walkthroughs to plot layout animations, we handle complete AI rendering, professional editing, and voiceovers.",
       primaryCta: "Book your AI video Today",
       secondaryCta: "Explore Property Showcase",
-      badge1: "Packages Starting at ₹2,500",
+      badge1: "Packages Starting at ₹1,000",
       badge2: "48–72h Turnaround",
       badge3: "100% Commercial Ad Rights"
     },
@@ -94,7 +94,7 @@ export const translations = {
     services: {
       badge: "End-to-End Real Estate Media",
       heading: "Comprehensive Video Services for Indian Real Estate",
-      subheading: "From 2D floor plans to broadcast-ready 3D architectural commercials with professional Tamil and English voiceovers starting from just ₹2,500.",
+      subheading: "From 2D floor plans to broadcast-ready 3D architectural commercials with professional Tamil and English voiceovers starting from just ₹1,000.",
       cta: "Book your AI video Today",
       items: [
         {
@@ -167,7 +167,7 @@ export const translations = {
       heading: "Explore Our Property Walkthroughs",
       subheading: "Click on any project to experience full-screen virtual tours with custom sound design and voiceover.",
       duration: "Duration",
-      rate: "From ₹2,500"
+      rate: "From ₹1,000"
     },
     valueProposition: {
       tagline: "The Smarter Alternative To Physical Film Crews",
@@ -180,7 +180,7 @@ export const translations = {
       pillar2Desc: "Receive complete edited property videos in 2 to 3 days instead of waiting weeks for physical videographers and drone teams.",
       pillar2Badge: "10x Faster Turnaround",
       pillar3Title: "Save Up To 80% Cost",
-      pillar3Desc: "Eliminate camera rentals, actor fees, drone hiring, and post-production studio charges with our transparent packages starting from ₹2,500.",
+      pillar3Desc: "Eliminate camera rentals, actor fees, drone hiring, and post-production studio charges with our transparent packages starting from ₹1,000.",
       pillar3Badge: "Transparent Pricing"
     },
     pricing: {
@@ -188,10 +188,10 @@ export const translations = {
       heading: "Complete Property Video Production. Transparent Packages.",
       subheading: "From 30-second social media reels to 10-minute gated community walkthroughs, choose the package that fits your campaign.",
       pricePrefix: "Starting at",
-      price: "₹2,500",
+      price: "₹1,000",
       priceSuffix: "for 30s video ad",
       cta: "Book your AI video Today",
-      subnote: "Starting at ₹2,500 for a 30s ad. Zero hidden fees. Includes 3D rendering and professional voiceover.",
+      subnote: "Starting at ₹1,000 for a 30s ad. Zero hidden fees. Includes 3D rendering and professional voiceover.",
       features: [
         {
           title: "3D & AI Property Modeling",
@@ -295,7 +295,7 @@ export const translations = {
     faq: {
       badge: "FREQUENTLY ASKED QUESTIONS",
       heading: "Frequently Asked Questions About Property Videos",
-      subheading: "Everything you need to know about our real estate video production packages starting from ₹2,500.",
+      subheading: "Everything you need to know about our real estate video production packages starting from ₹1,000.",
       items: [
         {
           question: "Can you create a walkthrough video if our building is still under construction?",
@@ -303,7 +303,7 @@ export const translations = {
         },
         {
           question: "How do your video packages and pricing work?",
-          answer: "Our pricing is transparent and pay-per-video: 30-second reels start at ₹2,500; a 1-minute walkthrough is ₹4,000; a 2-minute comprehensive property tour is ₹7,000; up to 10-minute master plan presentations at ₹30,000. All packages include complete 3D modeling, cinematic camera animation, professional voiceover, music, and revision rounds."
+          answer: "Our pricing is transparent and pay-per-video: 30-second reels start at ₹1,000; a 1-minute walkthrough is ₹2,000; a 2-minute comprehensive property tour is ₹3,500; up to 10-minute master plan presentations at ₹15,000. All packages include complete 3D modeling, cinematic camera animation, professional voiceover, music, and revision rounds."
         },
         {
           question: "Can we get voiceovers in both English and Tamil?",
@@ -323,10 +323,10 @@ export const translations = {
       heading: "Ready to Accelerate Your Property Sales?",
       description: "Give your apartment, villa, or plotting project the visual impact it deserves. Generate high-intent buyer inquiries and increase site visits with high-converting 3D property videos.",
       buttonText: "Book your AI video Today",
-      subtext: "Your first property video starts at just ₹2,500."
+      subtext: "Your first property video starts at just ₹1,000."
     },
     footer: {
-      tagline: "India's premier AI & 3D real estate video production service. High-converting walkthroughs, aerial CGI, and social media reels for builders, developers, and property agents starting from ₹2,500.",
+      tagline: "India's premier AI & 3D real estate video production service. High-converting walkthroughs, aerial CGI, and social media reels for builders, developers, and property agents starting from ₹1,000.",
       col1Title: "Property Video Types",
       col2Title: "Solutions",
       col3Title: "Get Started",
@@ -336,7 +336,7 @@ export const translations = {
     },
     modal: {
       stepOf: "Step {step} of 3",
-      pricePerMin: "Starting at ₹2,500",
+      pricePerMin: "Starting at ₹1,000",
       step1Title: "Select Property Video Type",
       step1Desc: "Which type of property video do you need? Every video includes 3D modeling, cinematic camera movements, professional voiceover, and music.",
       step1Btn: "Continue to Duration & Price",

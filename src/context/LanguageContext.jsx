@@ -44,9 +44,9 @@ export function LanguageProvider({ children }) {
   const currentLanguageObj = languages.find(l => l.code === currentLang) || languages[0];
 
   const currency = '₹';
-  const pricePerMinute = 2500;
-  const priceFormatted = '₹2,500';
-  const rateText = '₹2,500';
+  const pricePerMinute = 1000;
+  const priceFormatted = '₹1,000';
+  const rateText = '₹1,000';
 
   return (
     <LanguageContext.Provider value={{ 

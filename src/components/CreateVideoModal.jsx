@@ -19,47 +19,47 @@ const packages = [
     id: '30s',
     durationEn: '30 seconds',
     durationTa: '30 வினாடிகள்',
-    rateEn: '₹5,000/min',
-    rateTa: '₹5,000/நிமிடம்',
-    price: '₹2,500',
-    numericPrice: 2500
+    rateEn: '₹2,000/min',
+    rateTa: '₹2,000/நிமிடம்',
+    price: '₹1,000',
+    numericPrice: 1000
   },
   {
     id: '1m',
     durationEn: '1 minute',
     durationTa: '1 நிமிடம்',
-    rateEn: '₹4,000/min',
-    rateTa: '₹4,000/நிமிடம்',
-    price: '₹4,000',
-    numericPrice: 4000,
+    rateEn: '₹2,000/min',
+    rateTa: '₹2,000/நிமிடம்',
+    price: '₹2,000',
+    numericPrice: 2000,
     isPopular: true
   },
   {
     id: '2m',
     durationEn: '2 minutes',
     durationTa: '2 நிமிடங்கள்',
-    rateEn: '₹3,500/min',
-    rateTa: '₹3,500/நிமிடம்',
-    price: '₹7,000',
-    numericPrice: 7000
+    rateEn: '₹1,750/min',
+    rateTa: '₹1,750/நிமிடம்',
+    price: '₹3,500',
+    numericPrice: 3500
   },
   {
     id: '5m',
     durationEn: '5 minutes',
     durationTa: '5 நிமிடங்கள்',
-    rateEn: '₹3,200/min',
-    rateTa: '₹3,200/நிமிடம்',
-    price: '₹16,000',
-    numericPrice: 16000
+    rateEn: '₹1,800/min',
+    rateTa: '₹1,800/நிமிடம்',
+    price: '₹9,000',
+    numericPrice: 9000
   },
   {
     id: '10m',
     durationEn: '10 minutes',
     durationTa: '10 நிமிடங்கள்',
-    rateEn: '₹2,500/min',
-    rateTa: '₹2,500/நிமிடம்',
-    price: '₹30,000',
-    numericPrice: 30000
+    rateEn: '₹1,500/min',
+    rateTa: '₹1,500/நிமிடம்',
+    price: '₹15,000',
+    numericPrice: 15000
   }
 ];
 

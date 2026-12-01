@@ -108,7 +108,7 @@ export default function HeroSection({ onOpenShowreel, onOpenInquiryModal }) {
       );
     }
 
-    const priceRegex = /(?:₹[\s\u00A0]*2,500|₹[\s\u00A0]*2500|₹[\s\u00A0]*2,999|₹[\s\u00A0]*2999)(?:[\s\u00A0]*(?:\/|முதல்|லிருந்து)?[\s\u00A0]*(?:Minute|minute|நிமிடத்தில்|நிமிடம்)?)?\.?/i;
+    const priceRegex = /(?:₹[\s\u00A0]*1,000|₹[\s\u00A0]*1000|₹[\s\u00A0]*2,500|₹[\s\u00A0]*2500|₹[\s\u00A0]*2,999|₹[\s\u00A0]*2999)(?:[\s\u00A0]*(?:\/|முதல்|லிருந்து)?[\s\u00A0]*(?:Minute|minute|நிமிடத்தில்|நிமிடம்)?)?\.?/i;
     const match = text.match(priceRegex);
 
     if (match) {
@@ -129,7 +129,7 @@ export default function HeroSection({ onOpenShowreel, onOpenInquiryModal }) {
   };
 
   return (
-    <section className="relative overflow-hidden min-h-screen min-h-[100dvh] w-full flex flex-col justify-between text-white bg-slate-950 pt-16 sm:pt-24 lg:pt-28 pb-3 sm:pb-6">
+    <section className="relative overflow-hidden min-h-screen min-h-[100dvh] w-full flex flex-col justify-between text-white bg-slate-950 pt-24 sm:pt-32 lg:pt-36 pb-3 sm:pb-6">
       
       {/* Background Autoplay Loop Video (Full bleed 100vw × 100vh) */}
       <video
@@ -220,7 +220,7 @@ export default function HeroSection({ onOpenShowreel, onOpenInquiryModal }) {
         <div className="pt-2.5 sm:pt-5 border-t border-white/15">
           <div className="grid grid-cols-3 divide-x divide-white/15 text-center items-start">
             
-            {/* Badge 1: Packages Starting at ₹2,500 */}
+            {/* Badge 1: Packages Starting at ₹1,000 */}
             <div className="flex flex-col items-center justify-start px-1 xs:px-3 sm:px-4 group">
               <ClapperPlayIcon className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-400 mb-1 group-hover:scale-110 transition-transform duration-200" />
               <span className="text-[10px] xs:text-xs sm:text-sm font-bold text-white leading-tight sm:leading-snug">
